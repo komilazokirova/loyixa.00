@@ -50,3 +50,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-11-29 | 04:53 | 📚 Konspekt | JavaScript Closures (Yopiq funksiyalar) va Scope | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-11-30 | 05:37 | 💻 Amaliy Kod | Fetch with Exponential Backoff Retry Utility | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-01 | 13:40 | 📚 Konspekt | Browser Storage: localStorage, sessionStorage va Cookies | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
+| 2026-12-02 | 20:15 | 💻 Amaliy Kod | useClickOutside Hook for Modals and Dropdowns | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
