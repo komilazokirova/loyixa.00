@@ -1,12 +1,22 @@
-# 💾 Brauzer Xotirasi: localStorage vs sessionStorage vs Cookies
+# ⚡ React Performance Optimizatsiya: Qachon ishlatish kerak?
 
-Foydalanuvchi ma'lumotlarini brauzerda saqlashning 3 ta asosiy usuli bor:
+Ko'pincha yangi dasturchilar har bir funksiya va o'zgaruvchini `useCallback` yoki `useMemo` bilan o'rab chiqishadi. Bu aslida teskari natija — dastur ishlashini sekinlashtirishi mumkin.
 
 ---
 
-| Xususiyat | localStorage | sessionStorage | Cookies |
-| :--- | :--- | :--- | :--- |
-| **Yashash muddati** | Qo'lda o'chirilmaguncha saqlanadi | Tab (oyna) yopilguncha | Belgilangan Expire vaqti tugaguncha |
-| **Hajmi** | ~5-10 MB | ~5 MB | ~4 KB |
-| **Serverga yuboriladimi?** | Yo'q | Yo'q | Ha (Har bir HTTP so'rov bilan yuboriladi) |
-| **Xavfsizlik** | XSS hujumiga moyil | XSS hujumiga moyil | `HttpOnly` bayrog'i bilan XSS dan himoyalash mumkin |
+## 🔍 Qachon ishlatish kerak?
+
+1. **`React.memo`**:
+   * Komponent faqat Props o'zgargandagina qayta render bo'lishi kerak bo'lsa.
+
+2. **`useCallback`**:
+   * Komponent ichidagi funksiyani `React.memo` bilan o'ralgan bolalar (child) komponentlarga prop sifatida uzatayotganda.
+   * Aks holda har renderda yangi funksiya havolasi (reference) yaratilib, child baribir qayta chiziladi.
+
+3. **`useMemo`**:
+   * Qimmat (og'ir) hisob-kitob natijalarini keshlab turish uchun:
+   ```tsx
+   const filteredList = useMemo(() => {
+     return heavyCalculation(items);
+   }, [items]);
+   ```
