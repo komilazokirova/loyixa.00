@@ -52,3 +52,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-01 | 13:40 | 📚 Konspekt | Browser Storage: localStorage, sessionStorage va Cookies | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-02 | 20:15 | 💻 Amaliy Kod | useClickOutside Hook for Modals and Dropdowns | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-04 | 00:51 | 📚 Konspekt | React Performance: useMemo, useCallback va React.memo | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
+| 2026-12-05 | 06:14 | 📚 Konspekt | Clean Code: Frontend Dasturlashda SOLID va DRY Qoidalari | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
