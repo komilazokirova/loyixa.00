@@ -1,27 +1,15 @@
-# 🔄 JavaScript Event Loop: Microtasks va Macrotasks
+# 🚀 Core Web Vitals: Sayt tezligini oshirish bo'yicha qo'llanma
 
-JavaScript — **bir oqimli (single-threaded)** dasturlash tili bo'lib, bir vaqtning o'zida faqat bitta operatsiyani bajara oladi. Biroq u qanday qilib asinxron (non-blocking) ishlaydi? Bu **Event Loop** mexanizmi orqali amalga oshiriladi.
-
----
-
-## 🧱 Asosiy komponentlar:
-
-1. **Call Stack (Chaqiruvlar steki)**:
-   * Hozirda bajarilayotgan funksiyalar steki (LIFO — Last In, First Out).
-2. **Web APIs (Brauzer muhiti)**:
-   * `setTimeout`, `fetch`, DOM hodisalari kabi brauzer taqdim etadigan asinxron imkoniyatlar.
-3. **Microtask Queue (Mikrotopshiriqlar navbati)**:
-   * `Promise.then/catch/finally`, `queueMicrotask`, `async/await` natijalari.
-4. **Macrotask / Task Queue (Makrotopshiriqlar navbati)**:
-   * `setTimeout`, `setInterval`, `setImmediate`, I/O amallari.
+Google tomonidan veb-sayt foydalanuvchi tajribasini (UX) baholash uchun belgilangan 3 ta asosiy metrika:
 
 ---
 
-## ⚡ Ishlash ketma-ketligi (Prioritet qoidasi):
-
-1. Call Stack'dagi barcha sinxron kodlar to'liq bajariladi.
-2. Call Stack bo'shashi bilan, Event Loop **Microtask Queue**dagi barcha vazifalarni navbati bilan chaqiradi va bajaradi.
-3. Microtasklar tugagach, **bitta** Macrotask olinadi va bajariladi.
-4. Tsikl qaytadan takrorlanadi.
-
-> 💡 **Qoida**: Microtasklar har doim Macrotasklardan oldin bajariladi!
+1. **LCP (Largest Contentful Paint)**:
+   * Asosiy katta kontent (masalan: hero rasm yoki katta matn) qanchalik tez ko'rinishi.
+   * *Yaxshi ko'rsatkich*: < 2.5 soniya.
+2. **INP (Interaction to Next Paint)**:
+   * Foydalanuvchi sahifada biror tugmani bosganda ekranning javob qaytarish tezligi.
+   * *Yaxshi ko'rsatkich*: < 200 ms.
+3. **CLS (Cumulative Layout Shift)**:
+   * Sahifa yuklanayotganda elementlarning kutilmaganda sakrab, joyini o'zgartirishi.
+   * *Yaxshi ko'rsatkich*: < 0.1.
