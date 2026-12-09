@@ -1,15 +1,21 @@
-# 🚀 Core Web Vitals: Sayt tezligini oshirish bo'yicha qo'llanma
+# 📘 TypeScript: `interface` vs `type`
 
-Google tomonidan veb-sayt foydalanuvchi tajribasini (UX) baholash uchun belgilangan 3 ta asosiy metrika:
+TypeScript'da ma'lumotlar tuzilmasini aniqlash uchun `interface` yoki `type` ishlatiladi. Ular ko'p jihatdan bir-biriga o'xshash, lekin muhim farqlari bor.
 
 ---
 
-1. **LCP (Largest Contentful Paint)**:
-   * Asosiy katta kontent (masalan: hero rasm yoki katta matn) qanchalik tez ko'rinishi.
-   * *Yaxshi ko'rsatkich*: < 2.5 soniya.
-2. **INP (Interaction to Next Paint)**:
-   * Foydalanuvchi sahifada biror tugmani bosganda ekranning javob qaytarish tezligi.
-   * *Yaxshi ko'rsatkich*: < 200 ms.
-3. **CLS (Cumulative Layout Shift)**:
-   * Sahifa yuklanayotganda elementlarning kutilmaganda sakrab, joyini o'zgartirishi.
-   * *Yaxshi ko'rsatkich*: < 0.1.
+## ⚖️ Asosiy farqlar:
+
+1. **Declaration Merging (Bir nomli interfeyslarni birlashtirish)**:
+   * `interface` bir xil nom bilan bir necha bor e'lon qilinsa, maydonlari avtomatik birlashadi.
+   * `type`da esa nomni takrorlab bo'lmaydi (xatolik beradi).
+
+2. **Union va Primitivlar**:
+   * `type` orqali Union (`type Status = 'pending' | 'success'`) va primitivlarni nomlash mumkin.
+   * `interface` esa faqat Obyekt yoki Funksiya strukturalarini tasvirlaydi.
+
+---
+
+## 💡 Qoida:
+* Obyekt shakllari va kutubxona modellariga ko'pincha **`interface`**,
+* Union, Tuple va murakkab tiplar kombinatsiyasiga esa **`type`** tavsiya etiladi.
