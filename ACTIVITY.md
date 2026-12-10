@@ -57,3 +57,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-07 | 05:32 | 💻 Amaliy Kod | useClickOutside Hook for Modals and Dropdowns | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-08 | 11:12 | 📚 Konspekt | Core Web Vitals: LCP, INP va CLS Optimizatsiya | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-09 | 08:52 | 📚 Konspekt | TypeScript: Interface vs Type Aliases qiyosiy tahlili | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
+| 2026-12-10 | 12:50 | 📚 Konspekt | TypeScript: Interface vs Type Aliases qiyosiy tahlili | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
