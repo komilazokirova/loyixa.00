@@ -1,28 +1,47 @@
-import { useEffect, RefObject } from 'react';
-
 /**
- * useClickOutside Hook
- * Berilgan elementdan tashqariga bosilganda modal yoki menyuni yopish
+ * Custom Debounce va Throttle funksiyalari
+ * Tez-tez chaqiriladigan hodisalarni (scroll, resize, search input) optimizatsiya qilish
  */
-export function useClickOutside<T extends HTMLElement = HTMLElement>(
-  ref: RefObject<T | null>,
-  handler: (event: MouseEvent | TouchEvent) => void
-): void {
-  useEffect(() => {
-    const listener = (event: MouseEvent | TouchEvent) => {
-      const el = ref.current;
-      if (!el || el.contains((event.target as Node) || null)) {
-        return;
-      }
-      handler(event);
-    };
 
-    document.addEventListener('mousedown', listener);
-    document.addEventListener('touchstart', listener);
+export function debounce<T extends (...args: any[]) => any>(
+  func: T,
+  delay: number
+): { (...args: Parameters<T>): void; cancel: () => void } {
+  let timerId: ReturnType<typeof setTimeout> | null = null;
 
-    return () => {
-      document.removeEventListener('mousedown', listener);
-      document.removeEventListener('touchstart', listener);
-    };
-  }, [ref, handler]);
+  const debounced = (...args: Parameters<T>) => {
+    if (timerId !== null) {
+      clearTimeout(timerId);
+    }
+    timerId = setTimeout(() => {
+      func(...args);
+      timerId = null;
+    }, delay);
+  };
+
+  debounced.cancel = () => {
+    if (timerId !== null) {
+      clearTimeout(timerId);
+      timerId = null;
+    }
+  };
+
+  return debounced;
+}
+
+export function throttle<T extends (...args: any[]) => any>(
+  func: T,
+  limit: number
+): (...args: Parameters<T>) => void {
+  let inThrottle = false;
+
+  return (...args: Parameters<T>) => {
+    if (!inThrottle) {
+      func(...args);
+      inThrottle = true;
+      setTimeout(() => {
+        inThrottle = false;
+      }, limit);
+    }
+  };
 }
