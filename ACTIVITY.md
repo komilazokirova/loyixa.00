@@ -60,3 +60,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-10 | 12:50 | 📚 Konspekt | TypeScript: Interface vs Type Aliases qiyosiy tahlili | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-12 | 14:51 | 💻 Amaliy Kod | Custom Debounce and Throttle Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-13 | 12:41 | 📚 Konspekt | JavaScript Event Loop, Microtasks va Macrotasks | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
+| 2026-12-14 | 13:10 | 💻 Amaliy Kod | Custom Debounce and Throttle Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
