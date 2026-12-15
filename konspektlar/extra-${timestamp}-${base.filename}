@@ -1,27 +1,22 @@
-# 🔄 JavaScript Event Loop: Microtasks va Macrotasks
+# 🐻 Zustand vs Redux Toolkit: Qaysi birini tanlash kerak?
 
-JavaScript — **bir oqimli (single-threaded)** dasturlash tili bo'lib, bir vaqtning o'zida faqat bitta operatsiyani bajara oladi. Biroq u qanday qilib asinxron (non-blocking) ishlaydi? Bu **Event Loop** mexanizmi orqali amalga oshiriladi.
-
----
-
-## 🧱 Asosiy komponentlar:
-
-1. **Call Stack (Chaqiruvlar steki)**:
-   * Hozirda bajarilayotgan funksiyalar steki (LIFO — Last In, First Out).
-2. **Web APIs (Brauzer muhiti)**:
-   * `setTimeout`, `fetch`, DOM hodisalari kabi brauzer taqdim etadigan asinxron imkoniyatlar.
-3. **Microtask Queue (Mikrotopshiriqlar navbati)**:
-   * `Promise.then/catch/finally`, `queueMicrotask`, `async/await` natijalari.
-4. **Macrotask / Task Queue (Makrotopshiriqlar navbati)**:
-   * `setTimeout`, `setInterval`, `setImmediate`, I/O amallari.
+Frontend dasturlashda global holatni (Global State) boshqarish uchun eng mashhur ikkita vosita bu **Redux Toolkit (RTK)** va **Zustand**dir.
 
 ---
 
-## ⚡ Ishlash ketma-ketligi (Prioritet qoidasi):
+## 📊 Qiyosiy taqqoslash:
 
-1. Call Stack'dagi barcha sinxron kodlar to'liq bajariladi.
-2. Call Stack bo'shashi bilan, Event Loop **Microtask Queue**dagi barcha vazifalarni navbati bilan chaqiradi va bajaradi.
-3. Microtasklar tugagach, **bitta** Macrotask olinadi va bajariladi.
-4. Tsikl qaytadan takrorlanadi.
+| Xususiyat | Redux Toolkit | Zustand |
+| :--- | :--- | :--- |
+| **Boilerplate kod** | Ko'p (Slice, Store, Provider, Hooks) | Juda kam (1 ta `create` funksiyasi) |
+| **Provider kerakmi?** | Ha (`<Provider store={store}>`) | **Yo'q!** To'g'ridan-to'g'ri chaqiriladi |
+| **Kutubxona hajmi** | ~35-40 KB | **~1-2 KB** (O'ta yengil) |
+| **O'rganish tezligi** | O'rtacha | Juda tez va tushunarli |
+| **Asinxron amallar** | `createAsyncThunk` kerak | Oddiy `async/await` funksiya kifoya |
 
-> 💡 **Qoida**: Microtasklar har doim Macrotasklardan oldin bajariladi!
+---
+
+## 🚀 Xulosa:
+
+* **Zustand** — Kichik, o'rta va ko'plab zamonaviy yirik loyihalar uchun eng tezkor, qulay va yengil yechim.
+* **Redux Toolkit** — Juda katta korporativ jamoalarda qat'iy standartlar talab qilinganda ishlatiladi.
