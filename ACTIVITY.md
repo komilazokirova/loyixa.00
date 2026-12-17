@@ -63,3 +63,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-14 | 13:10 | 💻 Amaliy Kod | Custom Debounce and Throttle Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-15 | 19:18 | 📚 Konspekt | Zustand vs Redux Toolkit: Nega Zustand ommalashmoqda? | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-16 | 13:45 | 💻 Amaliy Kod | Deep Clone Utility with Circular Reference Handling | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
+| 2026-12-17 | 05:31 | 💻 Amaliy Kod | Custom Event Emitter / Pub-Sub Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
