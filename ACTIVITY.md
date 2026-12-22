@@ -67,3 +67,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-18 | 03:23 | 📚 Konspekt | Zustand vs Redux Toolkit: Nega Zustand ommalashmoqda? | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-20 | 02:36 | 💻 Amaliy Kod | Form Validation and Sanitization Rules | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-21 | 02:52 | 💻 Amaliy Kod | Custom Event Emitter / Pub-Sub Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
+| 2026-12-22 | 05:57 | 📚 Konspekt | Browser Storage: localStorage, sessionStorage va Cookies | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
