@@ -69,3 +69,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-21 | 02:52 | 💻 Amaliy Kod | Custom Event Emitter / Pub-Sub Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-22 | 05:57 | 📚 Konspekt | Browser Storage: localStorage, sessionStorage va Cookies | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-24 | 04:24 | 💻 Amaliy Kod | useLocalStorage React Custom Hook with Cross-Tab Sync | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
+| 2026-12-25 | 04:11 | 📚 Konspekt | TypeScript: Interface vs Type Aliases qiyosiy tahlili | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
