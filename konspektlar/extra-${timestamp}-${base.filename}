@@ -1,21 +1,22 @@
-# 📘 TypeScript: `interface` vs `type`
+# ⚡ React Performance Optimizatsiya: Qachon ishlatish kerak?
 
-TypeScript'da ma'lumotlar tuzilmasini aniqlash uchun `interface` yoki `type` ishlatiladi. Ular ko'p jihatdan bir-biriga o'xshash, lekin muhim farqlari bor.
-
----
-
-## ⚖️ Asosiy farqlar:
-
-1. **Declaration Merging (Bir nomli interfeyslarni birlashtirish)**:
-   * `interface` bir xil nom bilan bir necha bor e'lon qilinsa, maydonlari avtomatik birlashadi.
-   * `type`da esa nomni takrorlab bo'lmaydi (xatolik beradi).
-
-2. **Union va Primitivlar**:
-   * `type` orqali Union (`type Status = 'pending' | 'success'`) va primitivlarni nomlash mumkin.
-   * `interface` esa faqat Obyekt yoki Funksiya strukturalarini tasvirlaydi.
+Ko'pincha yangi dasturchilar har bir funksiya va o'zgaruvchini `useCallback` yoki `useMemo` bilan o'rab chiqishadi. Bu aslida teskari natija — dastur ishlashini sekinlashtirishi mumkin.
 
 ---
 
-## 💡 Qoida:
-* Obyekt shakllari va kutubxona modellariga ko'pincha **`interface`**,
-* Union, Tuple va murakkab tiplar kombinatsiyasiga esa **`type`** tavsiya etiladi.
+## 🔍 Qachon ishlatish kerak?
+
+1. **`React.memo`**:
+   * Komponent faqat Props o'zgargandagina qayta render bo'lishi kerak bo'lsa.
+
+2. **`useCallback`**:
+   * Komponent ichidagi funksiyani `React.memo` bilan o'ralgan bolalar (child) komponentlarga prop sifatida uzatayotganda.
+   * Aks holda har renderda yangi funksiya havolasi (reference) yaratilib, child baribir qayta chiziladi.
+
+3. **`useMemo`**:
+   * Qimmat (og'ir) hisob-kitob natijalarini keshlab turish uchun:
+   ```tsx
+   const filteredList = useMemo(() => {
+     return heavyCalculation(items);
+   }, [items]);
+   ```
