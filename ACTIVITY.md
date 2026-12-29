@@ -73,3 +73,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-26 | 04:08 | 💻 Amaliy Kod | Array Transformation Utilities (groupBy, chunk, uniqueBy) | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-27 | 03:16 | 📚 Konspekt | React Performance: useMemo, useCallback va React.memo | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
 | 2026-12-28 | 03:35 | 💻 Amaliy Kod | Fetch with Exponential Backoff Retry Utility | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
+| 2026-12-29 | 07:02 | 📚 Konspekt | CSS Grid va Flexbox: 1D va 2D tartiblash farqlari | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
