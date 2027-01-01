@@ -77,3 +77,4 @@ Agar foydalanuvchi o'sha kuni biror repo'ga kod push **qilmagan bo'lsa**, profil
 | 2026-12-30 | 04:52 | 💻 Amaliy Kod | Deep Clone Utility with Circular Reference Handling | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2026-12-31 | 04:54 | 💻 Amaliy Kod | Deep Clone Utility with Circular Reference Handling | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
 | 2027-01-01 | 04:49 | 📚 Konspekt | CSS Grid va Flexbox: 1D va 2D tartiblash farqlari | [extra-${timestamp}-${base.filename}](konspektlar/extra-${timestamp}-${base.filename}) |
+| 2027-01-02 | 04:58 | 💻 Amaliy Kod | Custom Debounce and Throttle Implementation | [extra-${timestamp}-${base.filename}](amaliyot/extra-${timestamp}-${base.filename}) |
